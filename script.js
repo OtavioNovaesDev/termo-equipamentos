@@ -24,4 +24,4 @@
     document.title = 'Termo de Responsabilidade - ' + c.name;
   }
   document.querySelectorAll('.switch button').forEach(function (b) { b.onclick = function () { setCo(b.dataset.co); }; });
-  setCo('greens');
+  setCo(new URLSearchParams(location.search).get('empresa') === 'be4hope' ? 'be4hope' : 'greens');
